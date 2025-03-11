@@ -4,7 +4,7 @@
 
 Please use the [HarpIA Survey](../../HarpIA_Survey) repository.
 
-### Production and test environments: 
+### Production and test environments 
 
 1. Install the [HarpIA Ajax](../../moodle-local_harpiaajax) plugin.
 2. Upload the plugin to the server by using one of these methods:<br>
